@@ -14,7 +14,7 @@ import numpy as np
 import statsmodels.api as sm
 from itertools import combinations
 
-BASE_DIR = os.path.join(os.path.dirname(__file__), "..")
+BASE_DIR = os.path.join(os.path.dirname(__file__), "..", "..")
 YTR_PATH = os.path.join(BASE_DIR, "data", "processed", "ytr_timeseries.csv")
 GROUPED_PATH = os.path.join(BASE_DIR, "data", "processed", "rsv_by_keyword_agegroup_month.csv")
 OUT_DIR = os.path.join(BASE_DIR, "output", "tables")

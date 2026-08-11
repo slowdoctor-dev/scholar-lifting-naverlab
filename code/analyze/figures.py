@@ -38,7 +38,7 @@ plt.rcParams["figure.dpi"] = 300
 plt.rcParams["savefig.dpi"] = 300
 plt.rcParams["savefig.bbox"] = "tight"
 
-BASE_DIR = os.path.join(os.path.dirname(__file__), "..")
+BASE_DIR = os.path.join(os.path.dirname(__file__), "..", "..")
 FIG_DIR = os.path.join(BASE_DIR, "output", "figures")
 
 # Color palette

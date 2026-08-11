@@ -10,7 +10,7 @@ import pandas as pd
 import numpy as np
 import statsmodels.api as sm
 
-BASE_DIR = os.path.join(os.path.dirname(__file__), "..")
+BASE_DIR = os.path.join(os.path.dirname(__file__), "..", "..")
 PROPS_PATH = os.path.join(BASE_DIR, "data", "processed", "annual_age_proportions.csv")
 YTR_PATH = os.path.join(BASE_DIR, "data", "processed", "ytr_timeseries.csv")
 OUT_DIR = os.path.join(BASE_DIR, "output", "tables")

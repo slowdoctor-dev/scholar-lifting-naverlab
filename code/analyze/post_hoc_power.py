@@ -12,7 +12,7 @@ import numpy as np
 import statsmodels.api as sm
 from scipy import stats
 
-BASE_DIR = os.path.join(os.path.dirname(__file__), "..")
+BASE_DIR = os.path.join(os.path.dirname(__file__), "..", "..")
 INPUT_PATH = os.path.join(BASE_DIR, "data", "processed", "rsv_by_keyword_agegroup_month.csv")
 TABLE2_PATH = os.path.join(BASE_DIR, "output", "tables", "table2_interaction_coefficients.csv")
 OUT_DIR = os.path.join(BASE_DIR, "output", "tables")

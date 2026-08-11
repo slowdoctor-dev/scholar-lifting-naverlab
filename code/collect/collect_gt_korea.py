@@ -27,7 +27,7 @@ KEYWORDS = [
 
 GEO = "KR"
 TIMEFRAME = "2016-01-01 2025-12-31"
-OUTPUT_DIR = Path(__file__).resolve().parent.parent / "data" / "raw"
+OUTPUT_DIR = Path(__file__).resolve().parent.parent.parent / "data" / "raw"
 OUTPUT_FILE = OUTPUT_DIR / "gt_korea_lifting.csv"
 
 SLEEP_BETWEEN = 15

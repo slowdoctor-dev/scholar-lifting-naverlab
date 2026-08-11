@@ -16,7 +16,7 @@ import os
 import pandas as pd
 import numpy as np
 
-BASE_DIR = os.path.join(os.path.dirname(__file__), "..")
+BASE_DIR = os.path.join(os.path.dirname(__file__), "..", "..")
 RAW_PATH = os.path.join(BASE_DIR, "data", "raw", "naver_rsv_all.csv")
 OUT_DIR = os.path.join(BASE_DIR, "data", "processed")
 

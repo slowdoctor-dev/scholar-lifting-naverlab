@@ -11,7 +11,7 @@ import pandas as pd
 import numpy as np
 from scipy import stats
 
-BASE_DIR = os.path.join(os.path.dirname(__file__), "..")
+BASE_DIR = os.path.join(os.path.dirname(__file__), "..", "..")
 NAVER_PATH = os.path.join(BASE_DIR, "data", "raw", "naver_rsv_all.csv")
 GT_PATH = os.path.join(BASE_DIR, "data", "raw", "gt_korea_lifting.csv")
 OUT_DIR = os.path.join(BASE_DIR, "output", "tables")

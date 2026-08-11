@@ -12,7 +12,7 @@ import sys
 from pytrends.request import TrendReq
 import pandas as pd
 
-OUTPUT_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "raw", "gt_global_prejuvenation.csv")
+OUTPUT_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "data", "raw", "gt_global_prejuvenation.csv")
 
 KEYWORDS = ["prejuvenation", "preventive botox", "baby botox"]
 TIMEFRAME = "2016-01-01 2025-12-31"

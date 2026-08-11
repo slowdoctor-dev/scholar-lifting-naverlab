@@ -38,7 +38,7 @@ AGE_CODES = [None, "3", "4", "5", "6", "7", "8", "9", "10", "11"]
 # None = all genders; 'f' = female; 'm' = male
 GENDERS = [None, "f", "m"]
 
-OUTPUT_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "raw", "naver_rsv_all.csv")
+OUTPUT_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "data", "raw", "naver_rsv_all.csv")
 
 MAX_RETRIES = 3
 MIN_INTERVAL = 1.2  # seconds between API calls
