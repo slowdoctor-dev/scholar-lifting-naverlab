@@ -15,6 +15,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.dates as mdates
 import matplotlib.font_manager as fm
 
 # Try Korean font
@@ -136,7 +137,7 @@ def figure2(props):
 
     fig, ax = plt.subplots(figsize=(10, 6))
     ax.stackplot(pivot.index, pivot.T.values,
-                 labels=["Traditional (45+)", "Middle (35-44)", "Young (20-34)"],
+                 labels=["Traditional (45+)", "Middle (35-44)", "Young (19-34)"],
                  colors=[COLORS["Traditional"], COLORS["Middle"], COLORS["Young"]],
                  alpha=0.85)
 
@@ -185,7 +186,7 @@ def figure3(table2):
     ax.axvline(x=0, color="black", linestyle="--", linewidth=0.8, alpha=0.5)
     ax.set_xlabel("β₃ (Time × Young Interaction Coefficient)", fontsize=11)
     ax.set_title("Figure 3. Age-Differential Growth Rate in Search Interest by Procedure\n"
-                 "(β₃ < 0 indicates faster growth in Traditional 45+ vs Young 20–34)", fontsize=10)
+                 "(β₃ < 0 indicates faster growth in Traditional 45+ vs Young 19–34)", fontsize=10)
 
     # Legend
     from matplotlib.lines import Line2D
@@ -256,10 +257,12 @@ def figure_exploratory_panels(grouped):
 
         ax.set_title(KW_ENGLISH.get(kw, kw), fontsize=11, fontweight="bold")
         ax.set_ylim(0, None)
+        ax.xaxis.set_major_locator(mdates.YearLocator(2))
+        ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
         if i == 0:
             ax.legend(fontsize=8)
 
-    fig.suptitle("Young (20-34) vs Traditional (45+) Search Interest by Procedure (Naver, 2016-2025)",
+    fig.suptitle("Young (19-34) vs Traditional (45+) Search Interest by Procedure (Naver, 2016-2025)",
                  fontsize=12, y=1.02)
     fig.supxlabel("Date")
     fig.supylabel("Mean RSV")

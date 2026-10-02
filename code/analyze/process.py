@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Phase 3: Process raw Naver RSV data into analytic datasets.
 
-1. Map age codes to 3 analytic groups (Young 20-34, Middle 35-44, Traditional 45+)
+1. Map age codes to 3 analytic groups (Young 19-34, Middle 35-44, Traditional 45+)
 2. Compute group-level mean RSV per keyword/period/gender
 3. Compute annual age-group proportional shares (Approach B)
 4. Compute Young-to-Traditional Ratio (YTR)

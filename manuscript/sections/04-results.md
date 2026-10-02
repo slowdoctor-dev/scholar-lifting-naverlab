@@ -2,11 +2,11 @@
 
 ### Overall Temporal Trends
 
-All 6 non-surgical lifting keyword groups showed positive overall growth in search interest between January 2016 and December 2025 (Figure 1). The aggregate time trend coefficient (β₁) was positive for all keywords, ranging from 0.333 per month (Thermage) to 0.705 per month (InMode). The strongest absolute growth was observed for InMode and the generic lifting procedure search term. Google Trends data showed that the global search term "baby botox" increased from a mean RSV of 11.6 in 2016 to 81.0 in 2025, while "prejuvenation" emerged from near-zero RSV before 2019 to a mean of 3.3 in 2025.
+All 6 non-surgical lifting keyword groups showed positive overall growth in search interest between January 2016 and December 2025 (Figure 1). The aggregate time trend coefficient (β₁) was positive for all keywords, ranging from 0.333 per month (Thermage) to 0.705 per month (InMode). The strongest absolute growth was observed for InMode and the generic lifting procedure search term. Google Trends data showed that the global search term "baby botox" increased from a mean RSV of 11.6 in 2016 to 81.0 in 2025, while "prejuvenation" emerged from near-zero RSV before 2019 to a mean of 3.3 in 2025. [CHECK?: β₁ is the Traditional-group reference slope, not aggregate growth. Young growth requires β₁ + β₃; cross-age growth comparisons remain scale-dependent.]
 
 ### Age Composition Shift
 
-The annual age-group proportional share revealed a progressive expansion of the Traditional (45+ years) demographic and contraction of the Young (20–34 years) demographic over the study period (Figure 2). The Traditional group's proportional share expanded from approximately 25% in 2016 to 38% in 2025, while the Young group's share contracted from approximately 37% to 28%. The Middle (35–44 years) group held the largest share in most years, although the Young group dominated in 2017–2018 and the Traditional group became largest by 2025.
+The annual age-group proportional share revealed a progressive expansion of the Traditional (45+ years) demographic and contraction of the Young (19–34 years) demographic over the study period (Figure 2). The Traditional group's proportional share expanded from approximately 25% in 2016 to 38% in 2025, while the Young group's share contracted from approximately 37% to 28%. The Middle (35–44 years) group held the largest share in most years, although the Young group dominated in 2017–2018 and the Traditional group became largest by 2025.
 
 The mean YTR across all keywords declined from 1.42 in 2016 (indicating youth dominance) to 0.77 in 2025 (indicating traditional-demographic dominance), with an overall slope of −0.156 per year (P = .004; R² = 0.66). In 2016, young adults searched at 1.42 times the rate of the traditional group; by 2025, the traditional group searched at 1.30 times the rate of the young group (Table 2). Five of 6 keywords showed a negative YTR slope, with thread lifting (실리프팅) showing the most consistent decline (slope = −0.147 per year; P < .001; R² = 0.88) and the generic lifting term (리프팅시술) showing the largest absolute change (YTR: 2.51 in 2016 to 0.62 in 2025). Only InMode showed a nonsignificant positive trend (slope = +0.025 per year; P = .56).
 
@@ -25,7 +25,7 @@ The mean YTR across all keywords declined from 1.42 in 2016 (indicating youth do
 | 2024 | 0.30 | 1.06 | 0.72 | 1.65 | 0.91 | 0.66 | 0.88 |
 | 2025 | 0.24 | 0.91 | 0.46 | 1.45 | 0.93 | 0.62 | 0.77 |
 
-*YTR greater than 1.0 indicates the Young group (20–34 years) has a larger proportional share; YTR less than 1.0 indicates the Traditional group (45+ years) has a larger share.*
+*YTR greater than 1.0 indicates the Young group (19–34 years) has a larger proportional share; YTR less than 1.0 indicates the Traditional group (45+ years) has a larger share.*
 
 ### Interaction Model Results (Approach A)
 
@@ -48,7 +48,7 @@ All 3 showed the "Maturation" pattern: β₁ was positive (Traditional group gro
 | Ulthera (HIFU) | 0.521 | −0.047 | 0.124 | −0.289 to +0.196 | .71 | .80 | NS |
 | InMode (RF) | 0.705 | −0.055 | 0.213 | −0.473 to +0.363 | .80 | .80 | NS |
 
-*β₁ represents the monthly growth rate for the Traditional (45+) group. β₃ represents the additional monthly growth rate for the Young (20–34) group relative to the Traditional group. Negative β₃ with positive β₁ indicates both groups grew, but the Traditional group grew faster (maturation pattern). NS indicates nonsignificant. P_BH denotes Benjamini-Hochberg false discovery rate–adjusted P values.*
+*β₁ represents the monthly growth rate for the Traditional (45+) group. β₃ represents the additional monthly growth rate for the Young (19–34) group relative to the Traditional group. Negative β₃ with positive β₁ indicates both groups grew, but the Traditional group grew faster (maturation pattern). NS indicates nonsignificant. P_BH denotes Benjamini-Hochberg false discovery rate–adjusted P values.*
 
 Notably, all 6 β₃ point estimates were negative or near zero (range, −0.573 to +0.053), and no keyword showed significant youth acceleration. The directionality was consistent even for the 3 nonsignificant keywords, suggesting a universal tendency toward traditional-demographic acceleration that reached statistical significance only for the keywords with the largest effect sizes.
 

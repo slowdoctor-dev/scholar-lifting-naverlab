@@ -12,7 +12,7 @@
 
 **Supplementary Table S6.** Joinpoint bootstrap confidence intervals: model selection frequency and 95% CIs for joinpoint locations (2000 bootstrap resamples).
 
-**Supplementary Figure S1.** Young (20–34) vs Traditional (45+) RSV time series by individual procedure keyword (6-panel display).
+**Supplementary Figure S1.** Young (19–34) vs Traditional (45+) RSV time series by individual procedure keyword (6-panel display).
 
 **Supplementary Figure S2.** Google Trends RSV for global prejuvenation-related search terms ("prejuvenation," "preventive botox," "baby botox"), 2016–2025.
 
