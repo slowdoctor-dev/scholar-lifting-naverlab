@@ -2,7 +2,7 @@
 
 ### Study Design
 
-This was a cross-sectional time series analysis of age-stratified internet search behavior, reported following the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) guidelines [18].
+This was a cross-sectional time series analysis of age-stratified internet search behavior, reported following the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) guidelines [17].
 
 ### Ethical Considerations
 
@@ -12,7 +12,7 @@ This study exclusively analyzed publicly available, aggregate, anonymized search
 
 #### Primary: Naver DataLab Search Trend API
 
-Data were collected through the Naver DataLab Search Trend API (endpoint: https://openapi.naver.com/v1/datalab/search) using application credentials obtained through Naver Developers. The study period was January 2016 to December 2025 (120 months), with monthly time resolution. The API returns a relative search volume index (RSV; range, 0–100) that is independently normalized within each query's parameter set (period × age × gender) [15]. This independent normalization means that RSV values from queries with different age or gender parameters cannot be directly compared in absolute terms — a methodological constraint addressed in our analytic design. [REF?: The API documents Naver capabilities and independent normalization, not worldwide exclusivity.]
+Data were collected through the Naver DataLab Search Trend API (endpoint: https://openapi.naver.com/v1/datalab/search) using application credentials obtained through Naver Developers. The study period was January 2016 to December 2025 (120 months), with monthly time resolution. The API returns a relative search volume index (RSV; range, 0–100) that is independently normalized within each query's parameter set (period × age × gender) [14]. This independent normalization means that RSV values from queries with different age or gender parameters cannot be directly compared in absolute terms — a methodological constraint addressed in our analytic design. [REF?: The API documents Naver capabilities and independent normalization, not worldwide exclusivity.]
 
 #### Secondary: Google Trends
 

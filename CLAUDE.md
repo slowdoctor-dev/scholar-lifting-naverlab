@@ -114,6 +114,15 @@ age label to 19–34 (API codes 3–5) in figures and captions. Figures/tables
 all regenerate from the committed raw data (tables to floating-point noise;
 see open item 2).
 
+
+A second reference pass on 2026-12-27 (log in
+`admin/reference-verification-2026-12-27.md`) resolved those: every entry was
+checked against PubMed/Crossref or the publisher page, seven were replaced,
+four removed, and the list renumbered to 24 in first-citation order (the
+numbers above are the old numbering). Still flagged: the Statistics Korea age
+shares (ref 18), the ISAPS figures (ref 1), the Fabi "45 and older" claim
+(ref 3), and the search-market-share source (ref 15 is news coverage; the
+share depends on the measure).
 ## Open items (owner confirmation needed)
 
 1. **Google Trends provenance is unresolved — blocker for submission.** Both
