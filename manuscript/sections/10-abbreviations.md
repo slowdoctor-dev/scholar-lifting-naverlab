@@ -6,7 +6,6 @@ BIC: Bayesian information criterion
 DW: Durbin-Watson
 FDR: false discovery rate
 GLS: generalized least squares
-GT: Google Trends
 HAC: heteroscedasticity and autocorrelation consistent
 HIFU: high-intensity focused ultrasound
 MDES: minimum detectable effect size

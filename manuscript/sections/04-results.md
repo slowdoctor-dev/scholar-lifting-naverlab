@@ -2,13 +2,13 @@
 
 ### Overall Temporal Trends
 
-All 6 non-surgical lifting keyword groups showed positive overall growth in search interest between January 2016 and December 2025 (Figure 1). The aggregate time trend coefficient (β₁) was positive for all keywords, ranging from 0.333 per month (Thermage) to 0.705 per month (InMode). The strongest absolute growth was observed for InMode and the generic lifting term. Google Trends data showed that the global search term "baby botox" increased from a mean RSV of 11.6 in 2016 to 81.0 in 2025, while "prejuvenation" emerged from near-zero RSV before 2019 to a mean of 3.3 in 2025. [CHECK?: β₁ is the Traditional-group reference slope, not aggregate growth. Young growth requires β₁ + β₃; cross-age growth comparisons remain scale-dependent.]
+All 6 non-surgical lifting keyword groups showed positive overall growth in search interest between January 2016 and December 2025 (Figure 1). The time trend coefficient for the Traditional reference group (β₁) was positive for all keywords, ranging from 0.333 per month (Thermage) to 0.705 per month (InMode), with the largest values for InMode and the generic lifting term. [CHECK?: β₁ is the Traditional-group reference slope, not aggregate growth. Young growth requires β₁ + β₃; cross-age growth comparisons remain scale-dependent.]
 
 ### Age Composition Shift
 
 The annual age-group proportional share revealed a progressive expansion of the Traditional (45+ years) demographic and contraction of the Young (19–34 years) demographic over the study period (Figure 2). The Traditional group's proportional share expanded from approximately 25% in 2016 to 38% in 2025, while the Young group's share contracted from approximately 37% to 28%. The Middle (35–44 years) group held the largest share in most years, although the Young group dominated in 2017–2018 and the Traditional group became largest by 2025.
 
-The mean YTR across all keywords declined from 1.42 in 2016 (indicating youth dominance) to 0.77 in 2025 (indicating traditional-demographic dominance), with an overall slope of −0.156 per year (P = .004; R² = 0.66). In 2016, the Young group searched at 1.42 times the rate of the Traditional group; by 2025, the Traditional group searched at 1.30 times the rate of the Young group (Table 2). Five of 6 keywords showed a negative YTR slope, with thread lifting (실리프팅) showing the most consistent decline (slope = −0.147 per year; P < .001; R² = 0.88) and the generic lifting term (리프팅시술) showing the largest absolute change (YTR: 2.51 in 2016 to 0.62 in 2025). Only InMode showed a nonsignificant positive trend (slope = +0.025 per year; P = .56).
+The mean YTR across all keywords declined from 1.42 in 2016 (indicating youth dominance) to 0.77 in 2025 (indicating traditional-demographic dominance), with an overall slope of −0.156 per year (P = .004; R² = 0.66). That is, the Young group's proportional share was 1.42 times the Traditional group's in 2016, whereas by 2025 the Traditional group's share was 1.30 times the Young group's (Table 2). Five of 6 keywords showed a negative YTR slope, with thread lifting (실리프팅) showing the most consistent decline (slope = −0.147 per year; P < .001; R² = 0.88) and the generic lifting term (리프팅시술) showing the largest absolute change (YTR: 2.51 in 2016 to 0.62 in 2025). Only InMode showed a nonsignificant positive trend (slope = +0.025 per year; P = .56).
 
 **Table 2. Young-to-Traditional Ratio (YTR) by Year and Keyword Group**
 
@@ -50,11 +50,11 @@ All 3 showed the maturation pattern: β₁ was positive (Traditional group growi
 
 *β₁ represents the monthly growth rate for the Traditional (45+) group. β₃ represents the additional monthly growth rate for the Young (19–34) group relative to the Traditional group. Negative β₃ with positive β₁ indicates both groups grew, but the Traditional group grew faster (maturation pattern). NS indicates nonsignificant. P_BH denotes Benjamini-Hochberg false discovery rate–adjusted P values.*
 
-Notably, all 6 β₃ point estimates were negative or near zero (range, −0.573 to +0.053), and no keyword showed significant youth acceleration. The directionality was consistent even for the 3 nonsignificant keywords, suggesting a universal tendency toward traditional-demographic acceleration that reached statistical significance only for the keywords with the largest effect sizes.
+Five of the 6 β₃ point estimates were negative (range, −0.573 to +0.053); the sole positive estimate (Thermage) was near zero and nonsignificant.
 
 #### Model Diagnostics and Autocorrelation Robustness
 
-Durbin-Watson statistics ranged from 0.09 to 0.80 across models (InMode: 0.09; Ulthera: 0.45; others: 0.62–0.80), and Ljung-Box Q(12) tests were significant for all models (all P < .001), indicating substantial residual autocorrelation. While Newey-West HAC standard errors provide asymptotically valid inference under heteroscedasticity and autocorrelation, the very low DW values — particularly for InMode (0.09) — raise concern about unmodeled dynamic structure. To address this, we present Prais-Winsten GLS results alongside the primary HAC results as a co-primary robustness check (Table 4).
+Durbin-Watson statistics ranged from 0.09 to 0.80 across models (InMode: 0.09; Ulthera: 0.45; others: 0.62–0.80), and Ljung-Box Q(12) tests were significant for all models (all P < .001), indicating substantial residual autocorrelation. Although Newey-West HAC standard errors provide asymptotically valid inference under heteroscedasticity and autocorrelation, the very low DW values — particularly for InMode — raise concern about unmodeled dynamic structure. We therefore present Prais-Winsten GLS results alongside the primary HAC results (Table 4).
 
 **Table 4. Comparison of Primary (Newey-West HAC) and Prais-Winsten GLS β₃ Estimates**
 
@@ -63,19 +63,19 @@ Durbin-Watson statistics ranged from 0.09 to 0.80 across models (InMode: 0.09; U
 | Thread lifting | −0.573 (<.001) | −0.579 (<.001) | Yes | Yes |
 | Lifting (generic) | −0.558 (<.001) | −0.547 (<.001) | Yes | Yes |
 | Shrink (HIFU) | −0.267 (<.001) | −0.323 (.07) | Yes | No (marginal) |
-| Thermage (RF) | +0.053 (.80) | — | — | — |
-| Ulthera (HIFU) | −0.047 (.80) | — | — | — |
-| InMode (RF) | −0.055 (.80) | — | — | — |
+| Thermage (RF) | +0.053 (.80) | +0.037 (.86) | Yes | Yes (both NS) |
+| Ulthera (HIFU) | −0.047 (.80) | −0.084 (.79) | Yes | Yes (both NS) |
+| InMode (RF) | −0.055 (.80) | +0.090 (.92) | No | Yes (both NS) |
 
-*PW denotes Prais-Winsten GLS with iterative AR(1) correction. The direction of β₃ was consistent for all keywords tested. Significance was concordant for thread lifting and generic lifting; HIFU-value retained negative direction but crossed the significance threshold under the more conservative PW standard errors.*
+*PW denotes Prais-Winsten GLS with iterative AR(1) correction; NS, nonsignificant. The direction of β₃ was consistent for 5 of 6 keywords; the InMode estimate changed sign but was near zero and nonsignificant under both methods. Significance was concordant for thread lifting and generic lifting; HIFU-value remained negative but lost significance under the more conservative PW standard errors.*
 
-The concordance of effect direction across both estimation approaches supports the robustness of the maturation finding for thread lifting and generic lifting — the 2 keywords with the strongest effect sizes. The effect direction for HIFU-value (β₃ consistently negative under both approaches) is robust, but its statistical significance is sensitive to the choice of autocorrelation correction, reflecting a more moderate effect size.
+Both estimation approaches thus supported the maturation finding for thread lifting and generic lifting, the 2 keywords with the largest effect sizes. For HIFU-value, the direction of β₃ was stable, but its statistical significance depended on the choice of autocorrelation correction.
 
 #### Additional Sensitivity Analyses
 
-The Fourier term specification produced β₃ estimates virtually identical to the primary analysis (all within 0.001 of the monthly-dummy estimates), confirming that the seasonal adjustment method did not influence the results.
+The Fourier term specification produced β₃ estimates virtually identical to the primary analysis (all within 0.001 of the monthly-dummy estimates), indicating that the seasonal adjustment method did not influence the results.
 
-In the platform migration sensitivity analysis, the maturation finding for thread lifting and generic lifting remained statistically significant even under the most extreme assumption of 7% annual attrition of young users from Naver (thread lifting: β₃ = −0.457, P_BH < .001; generic lifting: β₃ = −0.267, P_BH = .04). HIFU-value became nonsignificant at 5% attrition. At the 7% attrition level, Thermage and Ulthera showed significant positive β₃ (youth acceleration), indicating that the direction of the age-differential finding for these keywords is sensitive to assumptions about the magnitude of platform migration. Thread lifting and generic lifting, however, remained robustly negative across all scenarios (Supplementary Table S1).
+In the platform migration sensitivity analysis, the maturation finding for thread lifting and generic lifting remained statistically significant in every scenario, including the most extreme assumption of 7% annual attrition of young users from Naver (thread lifting: β₃ = −0.457, P_BH < .001; generic lifting: β₃ = −0.267, P_BH = .04; Supplementary Table S1). HIFU-value became nonsignificant at 5% attrition. At 7% attrition, Thermage and Ulthera showed significant positive β₃ (youth acceleration), indicating that the direction of the age-differential finding for these keywords is sensitive to the assumed magnitude of platform migration.
 
 #### Post Hoc Power Analysis
 
@@ -83,7 +83,7 @@ For the 3 nonsignificant keywords, the minimum detectable effect size (MDES) at 
 
 ### Gender Stratification
 
-The maturation pattern was present in both genders but was more pronounced among female searchers (Table 5). For thread lifting, the female β₃ was −0.652 (P_BH < .001) compared with the male β₃ of −0.161 (P_BH = .018) — a 4-fold difference in magnitude. For the generic lifting term, the female β₃ was −0.573 (P_BH < .001) compared with the male β₃ of −0.303 (P_BH = .002). The 3 keywords without significant overall maturation (Thermage, Ulthera, InMode) also showed no significant gender-specific patterns.
+The maturation pattern was present in both genders but was more pronounced among female searchers for thread lifting and generic lifting (Table 5). For thread lifting, the female β₃ was −0.652 (P_BH < .001) compared with the male β₃ of −0.161 (P_BH = .018) — a 4-fold difference in magnitude. For the generic lifting term, the female β₃ was −0.573 (P_BH < .001) compared with the male β₃ of −0.303 (P_BH = .002). For HIFU-value, the estimates were similar (female β₃ = −0.255, P_BH = .004; male β₃ = −0.246, P_BH = .003). The 3 keywords without significant overall maturation (Thermage, Ulthera, InMode) also showed no significant gender-specific patterns.
 
 **Table 5. β₃ (Time × Young) Stratified by Gender**
 
@@ -106,13 +106,13 @@ The 2-joinpoint model was selected as the best fit by BIC (BIC = −11.9 vs 1.5 
 - **Phase 2 (2018–2022):** YTR fell sharply from 2.24 to 0.85 (annual slope = −0.38; slope change from Phase 1: −0.80; P < .001). The traditional demographic accelerated its search growth, overtaking the Young group. YTR crossed parity (1.0) between 2021 and 2022.
 - **Phase 3 (2022–2025):** YTR stabilized at 0.77 to 0.88 (annual slope = −0.01; slope change from Phase 2: +0.37; P = .001). The age composition reached a new equilibrium with the Traditional group holding a larger relative share.
 
-The first inflection point at 2018 predates the COVID-19 pandemic by approximately 2 years, suggesting that the maturation process was already underway before the pandemic. The monthly-level sensitivity analysis (120 data points) selected the same 2-joinpoint structure, with inflection points at 2018.5 and 2022.0, confirming that the annual results were not an artifact of overfitting with 10 data points. However, we note that joinpoint regression on 10 annual observations has limited degrees of freedom, and the tight bootstrap CIs partly reflect the discrete nature of annual candidate joinpoints; the analysis should be interpreted as identifying approximate structural change periods rather than precise inflection dates.
+The first inflection point at 2018 predates the COVID-19 pandemic by approximately 2 years, suggesting that the maturation process was already underway before the pandemic. The monthly-level sensitivity analysis (120 data points) selected the same 2-joinpoint structure, with inflection points at 2018.5 and 2022.0, suggesting that the annual results were not an artifact of overfitting with 10 data points. However, joinpoint regression on 10 annual observations has limited degrees of freedom, and the tight bootstrap CIs partly reflect the discrete nature of annual candidate joinpoints; the analysis should be interpreted as identifying approximate structural change periods rather than precise inflection dates.
 
 ### Google Trends: Global Contextual Comparison
 
-Google Trends data showed exponential global growth of prejuvenation-related search terms: "baby botox" increased from a mean RSV of 11.6 (2016) to 81.0 (2025), while "prejuvenation" emerged from 0.0 (2016) to 3.3 (2025). These terms reflect a growing global narrative of younger consumers entering the aesthetic market.
+Google Trends data showed marked global growth of prejuvenation-related search terms: mean annual RSV for "baby botox" increased from 11.6 (2016) to 81.0 (2025), and "prejuvenation" rose from 0.0 in 2016, remaining near zero before 2019, to 3.3 in 2025. These terms reflect a growing global narrative of younger consumers entering the aesthetic market.
 
-The Korean Naver age-stratified data showed a different pattern from what the prejuvenation narrative would predict: the traditional 45+ demographic, not the young, showed the dominant growth trajectory. This contrast between the global prejuvenation narrative (visible in aggregate Google Trends data) and the age-stratified search behavior (visible only through Naver DataLab) is notable. However, it should be interpreted cautiously: Google Trends reflects worldwide English-language searches and cannot be directly compared with Korean-language Naver searches. The two data sources measure different populations, geographies, and languages. Rather than constituting a validated cross-platform discrepancy, this contrast illustrates the broader methodological point that aggregate search trend data cannot reveal age-specific dynamics — which is precisely the gap that Naver DataLab's age-stratified API addresses.
+The age-stratified Naver data showed a different pattern from what the prejuvenation narrative would predict: the traditional 45+ demographic, not the young, showed the dominant growth trajectory. Because the Google Trends series are worldwide, English-language, and not age-stratified, they measure different populations, geographies, and languages and are presented as context only, not as a validated cross-platform comparison.
 
 ---
 
