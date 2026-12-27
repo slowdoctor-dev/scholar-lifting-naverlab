@@ -30,14 +30,14 @@
 | | (c) Consider use of a flow diagram | Not applicable (aggregate search data, no participant flow) |
 | 14 | (a) Give characteristics of study participants and information on exposures and potential confounders | Results, Overall Temporal Trends (6 keywords, growth rates); Table 1 (keyword definitions) |
 | | (b) Indicate number of participants with missing data for each variable of interest | Results, Data Collection (InMode: 326 missing data points from early period) |
-| 15 | Cross-sectional study — Report numbers of outcome events or summary measures | Results, Tables 2–4; YTR values; β₃ coefficients with CIs |
-| 16 | (a) Give unadjusted estimates and, if applicable, confounder-adjusted estimates and their precision | Results, Tables 3–4 (β₃ with SE, 95% CI, P values); Model Diagnostics (DW, Ljung-Box Q) |
+| 15 | Cross-sectional study — Report numbers of outcome events or summary measures | Results, Tables 2–5; YTR values; β₃ coefficients with CIs |
+| 16 | (a) Give unadjusted estimates and, if applicable, confounder-adjusted estimates and their precision | Results, Tables 3–5 (β₃ with SE, 95% CI, P values); Model Diagnostics (DW, Ljung-Box Q) |
 | | (b) Report category boundaries when continuous variables were categorized | Methods, Age Group Definitions (Young 19–34, Middle 35–44, Traditional 45+) |
-| | (c) If relevant, consider translating estimates into meaningful clinical measures | Results, YTR interpretation ("young adults searched at 1.42 times the rate") |
-| 17 | Report other analyses done — e.g., analyses of subgroups and interactions, and sensitivity analyses | Results: Gender Stratification (Table 4); Joinpoint Analysis (annual + monthly sensitivity); Sensitivity Analyses (Prais-Winsten, Fourier, platform migration); Post-hoc Power Analysis; Google Trends Triangulation; Supplementary Tables S1–S4 |
+| | (c) If relevant, consider translating estimates into meaningful clinical measures | Results, YTR interpretation ("the Young group searched at 1.42 times the rate") |
+| 17 | Report other analyses done — e.g., analyses of subgroups and interactions, and sensitivity analyses | Results: Gender Stratification (Table 5); Joinpoint Analysis (annual + monthly sensitivity); Sensitivity Analyses (Prais-Winsten [Table 4], Fourier, platform migration); Post Hoc Power Analysis; Google Trends: Global Contextual Comparison; Supplementary Tables S1–S6 |
 | **Discussion** | | |
 | 18 | Summarise key results with reference to study objectives | Discussion, Principal Findings |
-| 19 | Discuss limitations of the study, taking into account sources of potential bias or imprecision | Discussion, Limitations (7 limitations with platform migration as primary; sensitivity analysis results referenced) |
+| 19 | Discuss limitations of the study, taking into account sources of potential bias or imprecision | Discussion, Limitations (9 limitations with platform migration as primary; sensitivity analysis results referenced) |
 | 20 | Give a cautious overall interpretation of results considering objectives, limitations, multiplicity of analyses, results from similar studies, and other relevant evidence | Discussion, Innovation Diffusion section; Conclusions (balanced interpretation acknowledging platform migration confound; sensitivity analysis bounds) |
-| 21 | Discuss the generalisability (external validity) of the study results | Discussion, Limitations ("single-country primary data... Korea's position as a global leader in aesthetic medicine provides external validity"); Methodological Contribution section |
+| 21 | Discuss the generalisability (external validity) of the study results | Discussion, Limitations (sixth limitation: "single-country primary data limit direct generalizability", with South Korea's per-capita procedure volume, device origination, and market maturity cited); Methodological Contribution section |
 | 22 | Give the source of funding and the role of the funders for the present study and, if applicable, for the original study on which the present article is based | Acknowledgments ("None"); no external funding |

@@ -10,7 +10,6 @@ GT: Google Trends
 HAC: heteroscedasticity and autocorrelation consistent
 HIFU: high-intensity focused ultrasound
 MDES: minimum detectable effect size
-OLS: ordinary least squares
 RF: radiofrequency
 RSV: relative search volume
 STROBE: Strengthening the Reporting of Observational Studies in Epidemiology

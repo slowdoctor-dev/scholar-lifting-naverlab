@@ -2,7 +2,7 @@
 
 **Supplementary Table S1.** Platform migration sensitivity analysis: β₃ (Time × Young) under simulated young-user attrition scenarios (3%, 5%, 7% annual Naver attrition).
 
-**Supplementary Table S2.** Post-hoc power analysis: minimum detectable effect size at 80% power, observed power, and required sample size for nonsignificant keywords.
+**Supplementary Table S2.** Post hoc power analysis: minimum detectable effect size at 80% power, observed power, and required sample size for nonsignificant keywords.
 
 **Supplementary Table S3.** Prais-Winsten GLS sensitivity analysis: β₃ estimates with AR(1)-corrected standard errors.
 
